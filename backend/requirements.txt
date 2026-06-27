@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+torch
+torchvision
+torchaudio
+opencv-python
+pillow
+python-multipart
+tqdm
+scipy
+transformers
+python-dotenv
+requests
